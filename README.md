@@ -14,6 +14,11 @@
 不鏽鋼 內六角螺絲 [ 1.5吋、2.5吋 ]  
 
 ### 數位模型
+<p align="center">
+  <a href="https://sketchfab.com/3d-models/2026-formosa-wooden-blocks-x2-c2d83e1a535946668aa79e31df207661" target="_blank" rel="nofollow">
+    <img src="https://media.sketchfab.com/models/c2d83e1a535946668aa79e31df207661/thumbnails/9c7ace5d7eb34df89a83d9dae1b22625/cf844454d5e54371b61c61857224c54e.jpeg" alt="圖一" width="60%" />
+  </a>
+</p>
 
 ### 施工步驟
 <p align="center">
